@@ -1,6 +1,6 @@
-const GAME_STATE = {
-    BEFORE: 'before',
-    IN_PROGRESS: 'in_progress',
-    ENDED: 'ended',
-}
-export {GAME_STATE};
+export const GAME_STATE = {
+  NOT_STARTED: 'NOT_STARTED',
+  IN_PROGRESS: 'IN_PROGRESS',
+  PAUSED: 'PAUSED',
+  FINISHED: 'FINISHED'
+};
